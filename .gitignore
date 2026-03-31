@@ -1,0 +1,5 @@
+# Claude Code internal files
+.claude/
+
+# MCP config (may contain API keys)
+.mcp.json

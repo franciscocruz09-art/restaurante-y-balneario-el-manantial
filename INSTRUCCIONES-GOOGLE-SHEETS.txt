@@ -1,0 +1,61 @@
+╔══════════════════════════════════════════════════════════════════╗
+║     CÓMO CONECTAR LAS RESERVAS A GOOGLE SHEETS (EXCEL)          ║
+║                  El Manantial – Paso a paso                     ║
+╚══════════════════════════════════════════════════════════════════╝
+
+SIGUE ESTOS PASOS UNA SOLA VEZ Y YA QUEDARÁ AUTOMÁTICO:
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+PASO 1 – Crear la hoja de Google Sheets
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+1. Ve a: https://sheets.google.com
+2. Crea una hoja nueva y llámala: "Reservas El Manantial"
+3. Deja la hoja abierta
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+PASO 2 – Crear el Script de Google
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+1. En la hoja de Google Sheets, ve al menú: Extensiones → Apps Script
+2. Borra todo lo que aparece en el editor
+3. Copia y pega TODO el código que está en el archivo: "reservas-script.gs"
+4. Haz clic en 💾 Guardar (ícono de disco o Ctrl+S)
+5. Ponle nombre al proyecto: "Reservas El Manantial"
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+PASO 3 – Publicar el Script como aplicación web
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+1. Haz clic en el botón azul "Implementar" (arriba a la derecha)
+2. Selecciona: "Nueva implementación"
+3. En "Tipo", selecciona: "Aplicación web"
+4. Configura:
+   - Descripción: Reservas El Manantial
+   - Ejecutar como: Yo (tu cuenta de Google)
+   - Quién tiene acceso: Cualquier usuario
+5. Haz clic en "Implementar"
+6. Google te pedirá permisos → Haz clic en "Autorizar acceso"
+   (puede aparecer una advertencia, haz clic en "Configuración avanzada" → "Ir a...")
+7. ¡IMPORTANTE! Copia la URL que aparece. Se ve así:
+   https://script.google.com/macros/s/XXXXXXXXXXX/exec
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+PASO 4 – Pegar la URL en la página web
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+1. Abre el archivo index.html con un editor de texto (clic derecho → Abrir con → Bloc de notas)
+2. Busca esta línea (Ctrl+F):
+   const GOOGLE_SCRIPT_URL = 'PEGA_AQUI_TU_URL';
+3. Reemplaza PEGA_AQUI_TU_URL con la URL que copiaste en el paso anterior
+4. Guarda el archivo
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+¡LISTO! Así funciona:
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+→ Cliente llena el formulario y hace clic en "Enviar por WhatsApp"
+→ Se abre WhatsApp con el mensaje listo (como antes)
+→ Los datos también se guardan AUTOMÁTICAMENTE en tu Google Sheet
+→ Tú abres la hoja y ves todas las reservas ordenadas como agenda
+
+Las columnas de tu hoja quedan así:
+│ Fecha registro │ Nombre │ Teléfono │ Fecha visita │ Hora │ Tipo │ Personas │ Nota │ Estado │
+
+Puedes descargar la hoja como Excel en cualquier momento:
+Archivo → Descargar → Microsoft Excel (.xlsx)
